@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Club AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="background-shapes"></div>
+
+    <div class="main-container">
+        <header class="chat-header">
+            <div class="logo">
+                <i class="fa-solid fa-robot"></i>
+            </div>
+            <div class="title">
+                <h1>ClubNavigator AI</h1>
+                <p>Ask me anything about campus clubs!</p>
+            </div>
+        </header>
+
+        <div class="chat-box" id="chat-box">
+            <div class="message bot-message">
+                <p>Hey there! 👋 I'm your campus guide. Ask me about the Robotics, Drama, or Coding club!</p>
+            </div>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="user-input" placeholder="Type your question here..." autocomplete="off">
+            <button onclick="sendMessage()" id="send-btn">
+                <i class="fa-solid fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
